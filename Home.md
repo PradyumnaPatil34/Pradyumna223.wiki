@@ -28,11 +28,43 @@ A home food outlet prepares soft drinks and stores them in plastic bottles. Beca
 |4.|No of bottle to be capped|The machine should cap two bottles per minute|
 |5.|Materials to be used|Materials used to build, must be non toxic and light weight|
 ## 1.3 Identifying Client's Objectives
-Step 1: Prepare a list of design objectives
-              Table 3: Objectives identified
+_Step 1: Prepare a list of design objectives_
+           
+            Table 3: Objectives identified         
 |Sl.No|Objectives|
 |-----|----------|
 |01|Machine should be Semi-automatic.|
 |02|Machine should be portable.|
 |03|Machine should be hygienic.|
 |04|Machine should be User-friendly.|
+## Problem definition version 1.1 
+_Design a semi-automatic bottle capping machine, which is able to do accurate and hygienic capping process,it should be portable and user-friendly_
+## 1.4 Identify constraints
+_Step 1: Prepare a list of design constraints_
+         Table 4: Identified Constraints
+|Sl.No|Constraints|
+|-----|-----------|
+|01|Machine should be less weighted.|
+|02|Dimensions 5 cubic ft|
+|03|Machine should fix at least two caps per minute.|
+|04|One litre bisleri bottle should be capped.|
+|05|Machine should cap one bottle at a time.|
+|06|The machine should work for 3 HRS continuously.|
+|07|Machine should be durable for 8 to 10 uses.|
+|08|It must be made up of non-toxic material.|
+|09|Cost of the machine should be within Rs-4000|
+## Problem definition version 1.2
+_Design a semi-automatic bottle capping machine, which is able to do accurate and hygienic capping process, it should be portable and user friendly.Machine must not exceed the volume of 5 cubic feets , should be able to cap atleast two bottles (each 1 litre) per minute, budget to build should not exceed Rs. 4000andit should work for 3 hours continuously._
+## 1.5 Establish Functions
+_Step 1: Prepare a list of design functions_
+            Table 5: Identified Functions
+|Sl.No|Functions|
+|-----|---------|
+|01|Cap the Bottle.|
+|02|Capping is done clean and tightly to ensure safety.|
+|03|indicate that process has been completed to the user|
+|04|Detect the level of liquid in the bottle|
+|05|Detect the bottle|
+|06|Hold Bottle|
+## Problem definition version 1.3 :-
+_Design a semi-automatic bottle capping machine, which is able to do accurate and hygienic capping process, it should be portable and user-friendly. Machine must not exceed the volume of 5 cubic feet, should be able to cap at least two bottles (each 1 litre) per minute, budget to build should not exceed Rs. 4000 and it should work for 3 hours continuously. Machine should indicate the user after capping process is completed and should not do capping in case if bottle is empty/partially filled.(Detect the level of liquid in the bottle)_
